@@ -1,12 +1,17 @@
 import { MaterialDesignIcons } from '@react-native-vector-icons/material-design-icons';
+import { router } from 'expo-router';
 import { useEffect, useRef, useState } from 'react';
 import { AccessibilityInfo, Animated, Easing, Pressable, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
+import {useFonts} from 'expo-font';
 
 export default function HomeScreen() {
   // Yerel durum
   const movement = useRef(new Animated.Value(0)).current;
   const [reduceMotion, setReduceMotion] = useState(true);
+  const [fontsLoaded] = useFonts ({
+    OoohBaby: require('../../assets/fonts/OoohBaby-Regular.ttf'),
+  });
 
   // Hareketi azalt tercihini izle
   useEffect(() => {
@@ -57,14 +62,13 @@ export default function HomeScreen() {
 
           <View style={styles.center}>
             <Text style={styles.welcome}>Benim</Text>
-            <Text style={styles.title}>Dijital Planlama{ '\n' }Ajandam</Text>
+            <Text style={[ styles.title, fontsLoaded && { fontFamily: 'OoohBaby' } ]}>Dijital Planlama{ '\n' }Ajandam</Text>
             <View style={styles.divider} />
             <Text style={styles.subtitle}>Küçük hedefler büyük sonuçlar.</Text>
           </View>
 
           <View style={styles.footer}>
-            {/* Ana ekran hazır olduğunda düğmeye geçiş eklenecek. */}
-            <Pressable disabled accessibilityRole="button" accessibilityState={{ disabled: true }} style={styles.button}>
+            <Pressable accessibilityRole="button" onPress={() => router.push('/dashboard')} style={styles.button}>
               <Text style={styles.buttonText}>Ajandamı aç</Text>
             </Pressable>
           </View>
@@ -99,10 +103,10 @@ const styles = StyleSheet.create({
   flowerBottomLeft: { position: 'absolute', bottom: '24%', left: '13%' },
   flowerBottomRight: { position: 'absolute', bottom: '20%', right: '13%' },
   center: { flex: 1, width: '100%', justifyContent: 'center', alignItems: 'center' },
-  welcome: { color: '#806A61', fontSize: 15, letterSpacing: 3, textTransform: 'uppercase', textAlign: 'center' },
-  title: { color: '#59463D', fontSize: 36, lineHeight: 47, fontFamily: 'serif', textAlign: 'center', marginTop: 16 },
+  welcome: { color: '#806A61', fontSize: 15, letterSpacing: 3, textAlign: 'center', fontFamily: 'ui-rounded' },
+  title: { color: '#59463D', fontSize: 36, lineHeight: 47, fontFamily: 'system-ui', textAlign: 'center', marginTop: 16 },
   divider: { width: 42, height: 1, backgroundColor: '#BDA89B', marginVertical: 22 },
-  subtitle: { color: '#806A61', fontSize: 15, textAlign: 'center', lineHeight: 24 },
+  subtitle: { color: '#806A61', fontSize: 15, textAlign: 'center', lineHeight: 24, fontFamily: 'ui-rounded', paddingHorizontal: 20 },
   footer: { width: '100%', alignItems: 'center' },
   button: { width: '100%', maxWidth: 250, minHeight: 54, justifyContent: 'center', alignItems: 'center', paddingHorizontal: 16, borderRadius: 27, borderWidth: 1, borderColor: '#BFAAA0', backgroundColor: '#F9F1EB' },
   buttonText: { color: '#67524A', fontSize: 16, fontWeight: '600', textAlign: 'center' },

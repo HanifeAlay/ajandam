@@ -45,6 +45,14 @@ Proje Expo, React Native ve TypeScript ile geliştiriliyor. Expo Router, ekranla
 - Son çiçekli tasarımın iPhone'daki görünümü ve hareketi henüz doğrulanmadı.
 - Simge paketi kurulumu sırasında npm sekiz güvenlik uyarısı bildirdi; nedenleri henüz incelenmedi.
 
+## 12 Aralık 2026
+
+- Karşılama ekranındaki “Dijital Planlama Ajandam” başlığına Oooh Baby yazı tipi eklendi; diğer iki yazı için yuvarlak sistem yazı tipi seçildi.
+- Paylaşılan HTML prototipi incelenerek avatarsız, pastel renkli bir ana ekran taslağı hazırlandı. Ajandam, Takvim, Yapılacaklar ve hızlı not alanları henüz geliştirilmedikleri için pasif gösteriliyor.
+- Kapaktaki “Ajandamı aç” düğmesi ana ekrana bağlandı; ana ekranın stilleri ayrı bir dosyada tutuldu.
+- TypeScript kontrolü hatasız tamamlandı. Yeni ana ekranın iPhone'da görünümü henüz doğrulanmadı.
+- Expo Go bağlantısı uzun süre beklemede kaldı; tarayıcıda da bir hydration hatası görüldü. İki sorunun nedeni henüz doğrulanmadı ve inceleme sonraya bırakıldı.
+
 ## Projeyi çalıştırma
 
 Proje klasöründe bağımlılıklar kuruluysa geliştirme sunucusunu başlatmak için:
