@@ -1,56 +1,56 @@
-# Welcome to your Expo app 👋
+# Ajandam
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Ajandam, notları, tarihli planları ve yapılacak işleri kişisel ve anlaşılır bir alanda bir araya getirmeyi amaçlayan bir mobil ajanda projesidir. Projenin adı şimdilik geçicidir.
 
-## Get started
+## Amaç ve hedef kitle
 
-1. Install dependencies
+Proje, günlük düzenini farklı uygulamalar arasında bölmeden takip etmek isteyen herkese hitap etmeyi hedefler. Fiziksel bir ajandanın sıcaklığını, kullanımı kolay bir mobil deneyimle birleştirmek istiyoruz. Uzun vadede gerçek kullanıcıların kullanabileceği ve portföyde sunulabilecek bir ürün geliştirmek amaçlanıyor.
 
-   ```bash
-   npm install
-   ```
+## Planlanan ilk sürüm
 
-2. Start the app
+- Kişiselleştirilebilen bir ajanda kapağı ve içindekiler ekranı.
+- Başlık ve metin içeren not sayfaları ve hızlı not alma.
+- Görev ekleme ve tamamlanma durumlarını takip etme.
+- Görevlerle bağlantılı aylık takvim.
 
-   ```bash
-   npx expo start
-   ```
+Bu özellikler henüz geliştirilmedi. Hesap sistemi ve veri saklama yaklaşımı geliştirme sırasında ayrıca netleştirilecek.
 
-In the output, you'll find options to open the app in a
+## Teknolojiler
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Proje Expo, React Native ve TypeScript ile geliştiriliyor. Expo Router, ekranlar arasında gezinme için kullanılan başlangıç şablonunda yer alıyor.
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 4 Aralık 2026
 
-## Get a fresh project
+- Mevcut Expo projesinin yapısı ve kurulu temel sürümleri incelendi.
+- Expo Go ile bağlantı kuruldu ve başlangıç ekranı iPhone'da görüntülendi.
+- HTML tasarım prototipi ve paylaşılan ekran görüntüleri incelendi. Fiziksel ajanda hissi veren kapak, tasarım için referans olarak belirlendi.
+- Tasarımın mobil ekranlara adım adım uyarlanması planlandı.
 
-When you're ready, run:
+## 9 Aralık 2026
+
+### Yapılanlar
+
+- Karşılama ekranı ve ana ekran için pastel tonlar ve fiziksel ajanda hissi taşıyan tasarım örnekleri incelendi.
+- React Native ile karşılama ekranının ilk taslağı oluşturuldu ve iPhone'da açıldığı doğrulandı.
+- İlk karakter tasarımı yerine krem tonlarında, ince çerçeveli bir ajanda kapağı hazırlandı.
+- Kapaktaki yazılar düzenlendi; üç renkli dikey geçiş ve pastel çiçek simgeleri eklendi. Çiçeklere hafif hareket verildi ve hareketi azaltma tercihine uyum eklendi.
+- Kullanılmayan web sekmesi dosyası kaldırıldı; TypeScript kontrolü hatasız tamamlandı.
+
+### Kararlar ve sonraki adımlar
+
+- Karşılama ekranında şimdilik hesap veya şifre bilgisi istenmeyecek. Hesap sistemiyle ilgili uzun vadeli karar ayrıca verilecek.
+- Ana ekran, ajanda hissini koruyan sade bir kontrol paneli olarak tasarlanacak. Ana ekran hazır olana kadar “Ajandamı aç” düğmesi pasif kalacak.
+- Ekran stillerinin ayrı `.styles.ts` dosyalarında, ortak renk ve boşluk değerlerinin ise ortak bir dosyada tutulması planlandı.
+- Pomodoro, ileride değerlendirilecek bir fikir olarak not edildi; ilk sürüme eklenmesine karar verilmedi.
+- Son çiçekli tasarımın iPhone'daki görünümü ve hareketi henüz doğrulanmadı.
+- Simge paketi kurulumu sırasında npm sekiz güvenlik uyarısı bildirdi; nedenleri henüz incelenmedi.
+
+## Projeyi çalıştırma
+
+Proje klasöründe bağımlılıklar kuruluysa geliştirme sunucusunu başlatmak için:
 
 ```bash
-npm run reset-project
+npm start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+iPhone'da Expo Go kullanırken bilgisayardaki Expo CLI ve telefondaki Expo Go aynı Expo hesabıyla açılmalıdır. Terminaldeki QR kod, telefonun kamerasıyla okutulabilir.
