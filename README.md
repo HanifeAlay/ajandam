@@ -53,6 +53,15 @@ Proje Expo, React Native ve TypeScript ile geliştiriliyor. Expo Router, ekranla
 - TypeScript kontrolü hatasız tamamlandı. Yeni ana ekranın iPhone'da görünümü henüz doğrulanmadı.
 - Expo Go bağlantısı uzun süre beklemede kaldı; tarayıcıda da bir hydration hatası görüldü. İki sorunun nedeni henüz doğrulanmadı ve inceleme sonraya bırakıldı.
 
+## 13 Aralık 2026
+
+- Expo Go ile uygulama iPhone'da yeniden açıldı ve ana ekranın ilk taslağı incelendi. Tarayıcıdaki hydration hatasının nedeni henüz doğrulanmadı.
+- Indie Flower yazı tipi, kapaktaki yardımcı yazılar ve ana ekran için eklendi. Kapak başlığındaki Oooh Baby yazı tipi korundu.
+- Ana ekran sadeleştirildi; sol defter halkaları korundu ve sağ kenara istenen bölümler için kaydırılabilir ayraçlar eklendi. Bölümler henüz geliştirilmediği için ayraçlar pasif durumda. Regl Takvimi ayracı görünüyor; isteğe bağlı açma ve kapama henüz yapılmadı.
+- Karşılama, Bugün ve Hatırlatma kartları düzenlendi. Görev ve etkinlik metinleri tasarımda sabit örneklerdir; henüz kayıtlı veri değildir.
+- Diyanet'in İstanbul takvimindeki 13 Aralık 2026 saatleriyle namaz vakitleri kartı hazırlandı. Sıradaki vakit ve geri sayım yalnızca bu tarih için hesaplanır; saatler otomatik güncellenmez ve kartta Diyanet bağlantısı bulunur. Bildirim özelliği henüz yoktur.
+- TypeScript kontrolü hatasız tamamlandı.
+
 ## Projeyi çalıştırma
 
 Proje klasöründe bağımlılıklar kuruluysa geliştirme sunucusunu başlatmak için:
